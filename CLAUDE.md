@@ -1,88 +1,85 @@
 # CLAUDE.md
 
-Guidance for AI assistants (and humans) working in this repository.
+이 저장소에서 작업하는 AI 어시스턴트(및 사람)를 위한 안내 문서입니다.
 
-> **Status: New / empty repository.** As of the last update to this file, the
-> `GITMUN` repository contained no source code, build configuration, or
-> application files. The sections below are a scaffold to be filled in as the
-> project takes shape. Anything marked **TBD** has not been established yet —
-> do **not** invent conventions to fill these gaps. When you add real code,
-> update the corresponding section here so this file always reflects the
-> actual state of the codebase.
+> **상태: 신규 / 빈 저장소.** 이 파일을 마지막으로 갱신한 시점 기준으로 `GITMUN`
+> 저장소에는 소스 코드, 빌드 설정, 애플리케이션 파일이 전혀 없습니다. 아래 섹션들은
+> 프로젝트가 구체화됨에 따라 채워 넣을 뼈대(scaffold)입니다. **TBD**로 표시된 항목은
+> 아직 정해지지 않은 것이므로, 빈 곳을 채우기 위해 규칙을 **임의로 지어내지 마세요.**
+> 실제 코드를 추가할 때는 이 파일이 항상 코드베이스의 실제 상태를 반영하도록 해당
+> 섹션을 함께 갱신하세요.
 
-## 1. Project Overview
+## 1. 프로젝트 개요
 
-- **Name:** GITMUN
-- **Purpose:** _TBD — describe what this project does and who it is for._
-- **Status:** Pre-initial-commit. No application code yet.
+- **이름:** GITMUN
+- **목적:** _TBD — 이 프로젝트가 무엇을 하며 누구를 위한 것인지 기술하세요._
+- **상태:** 최초 커밋 이전. 아직 애플리케이션 코드 없음.
 
-## 2. Tech Stack
+## 2. 기술 스택
 
-_TBD._ Record the language(s), framework(s), runtime, and package manager once
-chosen. Examples of what to capture here:
+_TBD._ 사용할 언어, 프레임워크, 런타임, 패키지 매니저가 정해지면 기록하세요. 여기에
+담을 내용 예시:
 
-- Language / runtime and version (e.g. Node 20, Python 3.12, Go 1.22)
-- Framework(s)
-- Package manager (npm / pnpm / yarn / pip / poetry / cargo / go mod …)
-- Database / external services
+- 언어 / 런타임 및 버전 (예: Node 20, Python 3.12, Go 1.22)
+- 프레임워크
+- 패키지 매니저 (npm / pnpm / yarn / pip / poetry / cargo / go mod …)
+- 데이터베이스 / 외부 서비스
 
-## 3. Repository Structure
+## 3. 저장소 구조
 
-_TBD._ There are no source directories yet. As the layout emerges, document the
-top-level directories and what each contains, for example:
+_TBD._ 아직 소스 디렉터리가 없습니다. 구조가 잡히면 최상위 디렉터리와 각 디렉터리의
+역할을 문서화하세요. 예시:
 
 ```
 .
-├── src/          # application source
-├── tests/        # automated tests
+├── src/          # 애플리케이션 소스
+├── tests/        # 자동화된 테스트
 └── ...
 ```
 
-## 4. Development Workflow
+## 4. 개발 워크플로
 
-### Setup
+### 환경 설정
 
-_TBD._ Document how to install dependencies and bootstrap a local environment
-(e.g. `npm install`, `pip install -e .`, `make setup`).
+_TBD._ 의존성 설치 및 로컬 환경 부트스트랩 방법을 문서화하세요
+(예: `npm install`, `pip install -e .`, `make setup`).
 
-### Common commands
+### 자주 쓰는 명령어
 
-Fill these in once the toolchain exists:
+툴체인이 갖춰지면 아래를 채우세요:
 
-| Task   | Command  |
-| ------ | -------- |
-| Install dependencies | _TBD_ |
-| Run the app / dev server | _TBD_ |
-| Run tests | _TBD_ |
-| Lint | _TBD_ |
-| Format | _TBD_ |
-| Build | _TBD_ |
+| 작업 | 명령어 |
+| ---- | ------ |
+| 의존성 설치 | _TBD_ |
+| 앱 / 개발 서버 실행 | _TBD_ |
+| 테스트 실행 | _TBD_ |
+| 린트 | _TBD_ |
+| 포맷 | _TBD_ |
+| 빌드 | _TBD_ |
 
-### Git conventions
+### Git 규칙
 
-- **Default branch:** _TBD_ (no branches exist on the remote yet).
-- **Feature branches:** create a branch for each change; do not commit directly
-  to the default branch.
-- **Commits:** write clear, imperative-mood messages describing the change.
-- Run tests and linters before committing once they exist.
+- **기본 브랜치:** _TBD_ (원격에 아직 브랜치가 없음).
+- **기능 브랜치:** 변경 단위마다 브랜치를 만들고, 기본 브랜치에 직접 커밋하지 마세요.
+- **커밋:** 변경 내용을 설명하는 명료한 명령형 메시지를 작성하세요.
+- 테스트와 린터가 마련되면 커밋 전에 실행하세요.
 
-## 5. Code Conventions
+## 5. 코드 컨벤션
 
-_TBD._ Record naming conventions, formatting rules, import ordering, error
-handling patterns, and any project-specific idioms once the codebase is
-established. Prefer encoding these as automated tooling (linter/formatter
-config) and reference that config here rather than restating rules by hand.
+_TBD._ 코드베이스가 자리 잡으면 네이밍 규칙, 포맷팅 규칙, import 정렬, 에러 처리
+패턴, 프로젝트 고유 관용구 등을 기록하세요. 규칙을 직접 글로 나열하기보다 가능한 한
+린터/포매터 설정 등 자동화 도구로 인코딩하고, 이 문서에서는 그 설정을 참조하세요.
 
-## 6. Testing
+## 6. 테스트
 
-_TBD._ Document the test framework, how to run the full suite vs. a single
-test, and the expectation for test coverage on new code.
+_TBD._ 테스트 프레임워크, 전체 스위트 vs 단일 테스트 실행 방법, 신규 코드에 대한
+커버리지 기대치를 문서화하세요.
 
-## 7. Notes for AI Assistants
+## 7. AI 어시스턴트를 위한 참고사항
 
-- This repository is currently empty. Before acting on any assumption about the
-  stack or structure, verify it against the actual files present.
-- Keep this file accurate: when you add code, tooling, or conventions, update
-  the relevant section in the same change rather than leaving it stale.
-- Do not fabricate build/test commands — only document commands that actually
-  work in the repo.
+- 이 저장소는 현재 비어 있습니다. 스택이나 구조에 대한 어떤 가정도 행동에 옮기기
+  전에 실제 존재하는 파일과 대조해 확인하세요.
+- 이 파일을 정확하게 유지하세요. 코드, 도구, 컨벤션을 추가할 때는 같은 변경 안에서
+  관련 섹션도 함께 갱신하여 내용이 낡지 않도록 하세요.
+- 빌드/테스트 명령어를 지어내지 마세요. 저장소에서 실제로 동작하는 명령어만
+  문서화하세요.
